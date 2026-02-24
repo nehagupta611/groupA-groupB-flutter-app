@@ -12,7 +12,7 @@ This app works on **Android and iOS**.
 ### 1. Install Flutter
 
 #### Windows:
-1. Download Flutter SDK: [Flutter Windows Install](https://docs.flutter.dev/get-started/install/windows)  
+1. Download Flutter SDK: [Flutter Windows Install](https://docs.flutter.dev/install)  
 2. Extract the zip to `C:\flutter`.  
 3. Add Flutter to PATH:
    - Search **Environment Variables** → Edit system environment variables → Environment Variables  
